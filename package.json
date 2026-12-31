@@ -1,0 +1,7 @@
+{
+  "name": "scudo",
+  "private": true,
+  "license": "GPL-3.0-or-later",
+  "scripts": { "test": "node tests/run.cjs" },
+  "devDependencies": { "playwright": "^1.50.0" }
+}

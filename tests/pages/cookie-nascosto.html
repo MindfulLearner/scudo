@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><title>banner che resta nella pagina</title>
+<div id="cookie-consenso"><button id="no">Rifiuta tutto</button></div>
+<div id="cookie-sordo"><button id="sordo">Rifiuta tutto</button></div>
+<script>
+window.clic = 0; window.clicSordo = 0;
+no.onclick = () => { window.clic++; document.getElementById('cookie-consenso').style.display = 'none'; };
+sordo.onclick = () => { window.clicSordo++; };
+setInterval(() => document.body.append(document.createElement('i')), 100);
+</script>

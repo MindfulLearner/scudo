@@ -1,0 +1,17 @@
+<!doctype html><meta charset="utf-8"><title>finto streaming</title>
+<style>body{font:16px sans-serif} #box{position:relative;width:640px;height:360px} iframe{width:640px;height:360px;border:0}</style>
+<h1>Film finto</h1>
+<a id="legit" href="/pages/streaming.html#info" target="_blank">Scheda del film</a>
+<div id="box">
+  <iframe id="player" src="http://127.0.0.1:8731/pages/player.html"></iframe>
+  <!-- trappola sopra il player, nella pagina principale -->
+  <a id="topTrap" href="https://hilltopads.net/z" target="_blank" style="position:absolute;left:0;top:0;width:640px;height:360px;z-index:9"></a>
+</div>
+<button id="guarda">Guarda</button>
+<script>
+  // trucco: iframe vuoto e il suo open()
+  document.getElementById('guarda').addEventListener('click', () => {
+    const f = document.createElement('iframe'); f.style.display = 'none'; document.body.append(f);
+    window.trucco = f.contentWindow.open('https://popcash.net/q');
+  });
+</script>

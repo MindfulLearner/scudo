@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8"><title>fastidi</title>
+<style>html,body{overflow:hidden} body{height:3000px}</style>
+<div id="onetrust-banner-sdk" style="position:fixed;bottom:0">Cookie
+  <button id="onetrust-reject-all-handler" onclick="window.rifiutato=1;this.parentNode.remove()">Reject all</button></div>
+<script>
+  setTimeout(() => {
+    document.body.insertAdjacentHTML('beforeend',
+      '<div id="nl" style="position:fixed;top:30%;left:30%;width:400px;height:200px">Subscribe to our newsletter! <input type="email"></div>' +
+      '<div id="fv" style="position:fixed;right:10px;bottom:10px;width:300px;height:170px"><video muted></video></div>');
+    Notification.requestPermission().then((r) => { window.notifiche = r; });
+  }, 300);
+</script>

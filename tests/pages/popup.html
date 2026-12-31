@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><title>popup e pubblicità</title>
+<ins class="adsbygoogle" id="ad">AD</ins>
+<button id="apri" onclick="window.open('https://example.org')">apri un altro sito</button>
+<script>
+  window.open('about:blank'); // popunder senza click
+  const a = document.createElement('a'); a.href = 'https://exoclick.com'; a.target = '_blank'; document.body.append(a); a.click();
+  const f = document.createElement('iframe'); f.src = 'https://doubleclick.net/ad'; f.id = 'adf'; document.body.append(f);
+</script>

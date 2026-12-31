@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><title>canvas a tutto schermo</title>
+<style>body{margin:0}canvas,#velo{position:fixed;inset:0;width:100vw;height:100vh}#velo{z-index:9999}</style>
+<canvas id="gioco"></canvas>
+<script>
+let n = 0; gioco.addEventListener('click', () => { document.title = 'click ' + (++n); });
+function mettiVelo() { const d = document.createElement('div'); d.id = 'velo'; document.body.appendChild(d); }
+</script>

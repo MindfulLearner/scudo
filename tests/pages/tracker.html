@@ -1,0 +1,13 @@
+<!doctype html><meta charset="utf-8"><title>tracker</title>
+<a id="l" href="https://example.org/p?id=7&utm_source=news&fbclid=ABC">link</a>
+<div class="banner-di-prova">pubblicità servita dal sito</div>
+<div class="solo-qui">regola di questo sito</div>
+<div class="permesso-qui">eccezione di questo sito</div>
+<script>
+  window.esiti = {};
+  const prova = (nome, url) => fetch(url, { mode: 'no-cors' }).then(() => { esiti[nome] = 'passato'; }, () => { esiti[nome] = 'fermato'; });
+  prova('noto', 'https://stats.g.doubleclick.net/x');
+  prova('daiFiltri', 'https://tracker-di-prova.example/x');
+  prova('stesso', '/pages/tracker.html');
+  prova('normale', 'https://cdn.example.net/x');
+</script>

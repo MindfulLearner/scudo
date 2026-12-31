@@ -1,0 +1,16 @@
+<!doctype html><meta charset="utf-8"><title>player finto</title>
+<style>html,body{margin:0;height:100%;background:#111;color:#fff;font:16px sans-serif} #play{position:absolute;left:280px;top:160px}</style>
+<button id="play">▶ play</button><div id="stato">fermo</div>
+<!-- trappola dentro il player -->
+<a id="trap" href="https://adsterra.com/x" target="_blank" style="position:absolute;inset:0;z-index:9"></a>
+<script>
+  let n = 0;
+  document.getElementById('play').addEventListener('click', () => { n++; document.getElementById('stato').textContent = 'parte ' + n; });
+  // popunder al primo click e trucco iframe vuoto
+  let primo = true;
+  document.addEventListener('click', () => {
+    if (primo) { primo = false; window.open('https://popads.net/x'); }
+    const f = document.createElement('iframe'); document.body.append(f);
+    f.contentWindow.open('https://exoclick.com/y');
+  }, true);
+</script>
